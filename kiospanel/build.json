@@ -1,0 +1,10 @@
+{
+  "platform": "android",
+  "kind": "android",
+  "name": "NEUZORIA",
+  "slug": "neuzoria",
+  "package": "com.neuzoria.app",
+  "bundle": "com.neuzoria.app",
+  "versionCode": 1,
+  "keySha256": "F5:A5:D6:AA:9F:5A:D4:67:41:BE:F5:73:FE:A9:41:CA:D1:E6:15:9A:CC:0E:CA:D8:A9:F8:7E:74:52:EB:DC:C7"
+}
